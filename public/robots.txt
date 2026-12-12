@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thingscloudmcp.com/sitemap.xml
+Sitemap: https://things.bowled.xyz/sitemap.xml

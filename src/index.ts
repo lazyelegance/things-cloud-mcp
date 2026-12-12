@@ -22,7 +22,7 @@ interface Env {
 const SERVER_INFO = {
   name: "Things Cloud MCP",
   version: "2.0.0",
-  icons: [{ src: "https://thingscloudmcp.com/favicon.svg", mimeType: "image/svg+xml" }],
+  icons: [{ src: "https://things.bowled.xyz/favicon.svg", mimeType: "image/svg+xml" }],
 };
 const INSTRUCTIONS =
   "Things Cloud MCP server for managing Things 3 tasks, projects, areas, and tags. " +
